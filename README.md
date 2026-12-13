@@ -30,7 +30,7 @@ Android app built with **Expo (React Native)**. The delivered APK is **standalon
 
 **`BuddyShare-v1.0.0-release.apk`** is at the project root — a signed release build (65 MB, `com.buddyshare.app`, Android 7+ / minSdk 24). Copy it to your phone and install it; Android may ask to allow "install unknown apps".
 
-- SHA-256: `6ff8b0e2e882727641f57ff12bfa84d4e0535327316d2c1a66a5e2a6cec83613`
+- SHA-256: `0b68ce02d86cda09aecc3eb64e0422cd857e446771a19b586264d2923d774d83`
 - **No setup needed.** Install it, open it, sign up with any `@cambridge.edu.in` address, and everything runs on the phone. No computer, no Wi‑Fi, no server URL.
 - Data (requests, offers, rentals, wallet, notifications) persists across restarts. **Profile → Reset demo data** wipes activity but keeps your account.
 - Built-in Cambridge students (Rohan, Ananya, Vikram) automatically quote on your requests, pay, and confirm returns after a few seconds so you can experience every step. You can also quote on *their* requests.
